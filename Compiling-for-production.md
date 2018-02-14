@@ -1,0 +1,2 @@
+Once you have your project ready for production, just run the `npm run build` (or `yarn build`) script and
+that will start a production ready build inside a `build` directory at the root of your application
